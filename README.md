@@ -146,6 +146,16 @@
 </div>
 
 <!-- 🚀 PINNED PROJECTS -->
+<h3>🌌 GitMultiverse — Multi-Account Git Identity, .env Vault & Secure Handoff</h3>
+<blockquote>একই কম্পিউটারে অফিস, ক্লায়েন্ট ও পার্সোনাল একাধিক Git অ্যাকাউন্ট আইসোলেশন, age-এনক্রিপ্টেড <code>.env.gitm</code> ভল্ট, প্রি-AI চেকপয়েন্ট এবং নিরাপদ মাল্টি-ডিভাইস <code>.gmshelf</code> হ্যান্ডঅফ — Go + Wails + React-এ তৈরি ওপেন-সোর্স (MIT) CLI ও ডেস্কটপ অ্যাপ।</blockquote>
+<ul>
+  <li>📦 <a href="https://github.com/JahidGittu/Git-Multiverse">GitHub Repository</a> · <a href="https://github.com/JahidGittu/Git-Multiverse/releases/latest">Latest Release</a></li>
+  <li>🎥 <a href="https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.0/GitMultiverse-Demo-BN-1080p.mp4">Full 1080p Demo Video (Bangla)</a></li>
+  <li>🧰 Go 1.26, Wails v2, React, TypeScript, SQLite, age encryption, Cobra CLI</li>
+</ul>
+
+https://github.com/user-attachments/assets/d8a22ead-249c-47b3-afdb-d86ba8c29442
+
 <h3>💡 Bill Management Website</h3>
 <blockquote>একটি সহজ ইউটিলিটি বিল ম্যানেজমেন্ট সিস্টেম যেখানে ইউজাররা বিদ্যুৎ, পানি, গ্যাস ইত্যাদি বিল দেখতে ও পেমেন্ট করতে পারে।</blockquote>
 <ul>
