@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Custom Animated SVG Hero Banner -->
-<img src="https://raw.githubusercontent.com/JahidGittu/JahidGittu/main/assets/profile-banner.svg?v=ed70ba1c" alt="Jahid Hossen - Welcome to my GitHub!" width="100%" />
+<img src="https://raw.githubusercontent.com/JahidGittu/JahidGittu/ed70ba1cf93fe40b03dc52dc06168b2eed4f253e/assets/profile-banner.svg" alt="Jahid Hossen - Welcome to my GitHub!" width="100%" />
 
 <br/><br/>
 
