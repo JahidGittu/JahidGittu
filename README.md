@@ -1,10 +1,9 @@
 <div align="center">
 
-<!-- Top Hero Banner -->
-<img src="https://github.com/JahidGittu/JahidGittu/raw/main/assets/Git%20Profiel%20Banner.jpg" alt="Jahid Hossen Banner" width="100%" />
+<!-- Custom Animated SVG Hero Banner -->
+<img src="https://raw.githubusercontent.com/JahidGittu/JahidGittu/main/assets/profile-banner.svg" alt="Jahid Hossen - Welcome to my GitHub!" width="100%" />
 
-<!-- Animated Waving Capsule Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:00d9ff&height=165&section=header&text=Jahid%20Hossen&fontSize=44&fontAlignY=36&animation=twinkling&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20TypeScript%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js%20%E2%80%A2%20PostgreSQL%20%E2%80%A2%20DevOps&descAlignY=60&descSize=14" alt="Jahid Hossen Header" />
+<br/><br/>
 
 <!-- Animated Typing Subheader -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2600&pause=1000&color=00D9FF&center=true&vCenter=true&height=55&width=820&lines=Full+Stack+Developer+%7C+TypeScript+%26+Next.js;Building+Production+SaaS+%26+Self-Hosted+DevOps;Open-Source+Creator+of+GitMultiverse+%26+DevPI" alt="Typing Subheader" />
