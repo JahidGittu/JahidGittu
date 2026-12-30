@@ -7,7 +7,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:00d9ff&height=165&section=header&text=Jahid%20Hossen&fontSize=44&fontAlignY=36&animation=twinkling&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20TypeScript%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js%20%E2%80%A2%20PostgreSQL%20%E2%80%A2%20DevOps&descAlignY=60&descSize=14" alt="Jahid Hossen Header" />
 
 <!-- Animated Typing Subheader -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2600&pause=1000&color=00D9FF&center=true&multiline=true&width=820&lines=Full+Stack+Developer+%7C+TypeScript+%26+Next.js;Building+Production+SaaS+%26+Self-Hosted+DevOps;Open-Source+Creator+of+GitMultiverse+%26+DevPI" alt="Typing Subheader" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2600&pause=1000&color=00D9FF&center=true&vCenter=true&height=55&width=820&lines=Full+Stack+Developer+%7C+TypeScript+%26+Next.js;Building+Production+SaaS+%26+Self-Hosted+DevOps;Open-Source+Creator+of+GitMultiverse+%26+DevPI" alt="Typing Subheader" />
 
 <br/>
 
@@ -90,10 +90,10 @@ https://github.com/user-attachments/assets/7f428b77-8ad2-44b0-8a5a-caebbba92751
 <img src="https://skillicons.dev/icons?i=ts,js,go,py,html,css" height="44" alt="Languages" />
 
 #### Frontend & State
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux,vite,framer" height="44" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux,vite" height="44" alt="Frontend" />
 
-#### Backend, ORM & Real-Time
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,firebase,graphql" height="44" alt="Backend" />
+#### Backend, ORM & Auth
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,firebase" height="44" alt="Backend" />
 
 #### Databases & Caching
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite" height="44" alt="Databases" />
